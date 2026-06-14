@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="diskutil.vcxproj" Id="e9c7acb0-a238-4a5d-9b04-39a0f33b092a" />
+</Solution>
